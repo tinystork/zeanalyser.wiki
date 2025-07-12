@@ -2,29 +2,6 @@
 
 Ce guide a pour objectif d'expliquer l'intérêt et les bonnes pratiques de filtrage des fichiers bruts en astrophotographie avant le processus de *stacking*, spécifiquement dans le cadre du projet **Zeanalyser**.
 
-### Table des matières
-
-1. [[Contexte et objectif](https://chatgpt.com/c/6871aa49-6a04-800f-9823-f8051cedbe63#contexte-et-objectif)](#contexte-et-objectif)
-2. [[Pourquoi filtrer ?](https://chatgpt.com/c/6871aa49-6a04-800f-9823-f8051cedbe63#pourquoi-filtrer)](#pourquoi-filtrer)
-3. [[Filtrage par indice de pollution lumineuse (Bortle)](https://chatgpt.com/c/6871aa49-6a04-800f-9823-f8051cedbe63#filtrage-par-indice-de-pollution-lumineuse-bortle)](#filtrage-par-indice-de-pollution-lumineuse-bortle)
-
-   * 3.1. Définition de l'échelle de Bortle
-   * 3.2. Avantages du tri par Bortle
-   * 3.3. Mise en œuvre dans Zeanalyser
-4. [[Filtrage par type de filtre optique](https://chatgpt.com/c/6871aa49-6a04-800f-9823-f8051cedbe63#filtrage-par-type-de-filtre-optique)](#filtrage-par-type-de-filtre-optique)
-
-   * 4.1. Types de filtres courants
-   * 4.2. Avantages du tri par filtre
-   * 4.3. Mise en œuvre dans Zeanalyser
-5. [[Filtrage par lieu de prise de vue](https://chatgpt.com/c/6871aa49-6a04-800f-9823-f8051cedbe63#filtrage-par-lieu-de-prise-de-vue)](#filtrage-par-lieu-de-prise-de-vue)
-
-   * 5.1. Impact du site
-   * 5.2. Avantages du tri par site
-   * 5.3. Mise en œuvre dans Zeanalyser
-6. [[Intégration dans Zeanalyser](https://chatgpt.com/c/6871aa49-6a04-800f-9823-f8051cedbe63#int%C3%A9gration-dans-zeanalyser)](#intégration-dans-zeanalyser)
-7. [[Conclusion](https://chatgpt.com/c/6871aa49-6a04-800f-9823-f8051cedbe63#conclusion)](#conclusion)
-
----
 
 ## Contexte et objectif
 
