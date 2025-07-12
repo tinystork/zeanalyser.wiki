@@ -1,6 +1,6 @@
 <html>
 <body>
-<!--StartFragment--><h1 data-start="0" data-end="71">Wiki — Installing and Configuring the Bortle Raster in <strong data-start="57" data-end="71">zeanalyser</strong></h1>
+<!--StartFragment--><h1 data-start="0" data-end="71">Installing and Configuring the Bortle Raster in <strong data-start="57" data-end="71">zeanalyser</strong></h1>
 <h2 data-start="73" data-end="99">1. Why a Bortle Raster?</h2>
 <p data-start="101" data-end="220">The Bortle scale assesses night-sky darkness.<br data-start="146" data-end="149">
 Linking each FITS frame to its Bortle class enables <strong data-start="201" data-end="215">zeanalyser</strong> to :</p>
