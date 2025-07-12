@@ -1,30 +1,3 @@
-## Filtering Astrophotography Files for Zeanalyser
-
-This guide explains the importance and best practices for filtering raw astrophotography files before the *stacking* process, specifically within the **Zeanalyser** project.
-
-### Table of Contents
-
-1. [[Context and Objective]
-2. [[Why Filter?]
-3. [[Filtering by Light Pollution Level (Bortle)]
-
-   * 3.1. Definition of the Bortle Scale
-   * 3.2. Benefits of Bortle-Based Filtering
-   * 3.3. Implementation in Zeanalyser
-4. [[Filtering by Optical Filter Type](https://chatgpt.com/c/6871aa49-6a04-800f-9823-f8051cedbe63#filtering-by-optical-filter-type)](#filtering-by-optical-filter-type)
-
-   * 4.1. Common Filter Types
-   * 4.2. Benefits of Filter-Based Sorting
-   * 4.3. Implementation in Zeanalyser
-5. [[Filtering by Capture Location](https://chatgpt.com/c/6871aa49-6a04-800f-9823-f8051cedbe63#filtering-by-capture-location)](#filtering-by-capture-location)
-
-   * 5.1. Site Impact
-   * 5.2. Benefits of Site-Based Filtering
-   * 5.3. Implementation in Zeanalyser
-6. [[Integration into Zeanalyser](https://chatgpt.com/c/6871aa49-6a04-800f-9823-f8051cedbe63#integration-into-zeanalyser)](#integration-into-zeanalyser)
-7. [[Conclusion](https://chatgpt.com/c/6871aa49-6a04-800f-9823-f8051cedbe63#conclusion)](#conclusion)
-
----
 
 ## Context and Objective
 
